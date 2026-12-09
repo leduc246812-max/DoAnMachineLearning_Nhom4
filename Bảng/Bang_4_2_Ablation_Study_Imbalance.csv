@@ -1,0 +1,7 @@
+Họ Mô hình,Chiến lược Cân bằng,Accuracy,Precision,Recall,F1-Score,ROC-AUC,PR-AUC
+Logistic Regression,1. Không cân bằng,0.8873,0.756,0.4136,0.5347,0.9001,0.6516
+Logistic Regression,2. class_weight=balanced,0.8484,0.5101,0.7932,0.6209,0.9098,0.6607
+Logistic Regression,3. SMOTENC (50:50),0.8497,0.5135,0.7461,0.6083,0.8881,0.6359
+Random Forest,1. Không cân bằng,0.9017,0.7554,0.5497,0.6364,0.9302,0.7511
+Random Forest,2. class_weight=balanced,0.8718,0.5622,0.8168,0.666,0.93,0.7281
+Random Forest,3. SMOTENC (50:50),0.8837,0.6,0.7696,0.6743,0.9253,0.6887

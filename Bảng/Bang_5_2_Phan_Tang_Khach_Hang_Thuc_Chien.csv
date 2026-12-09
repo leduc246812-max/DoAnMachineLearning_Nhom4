@@ -1,0 +1,4 @@
+Phân tầng Khách hàng,So_Phien,Ty_Trong_Luu_Luong_Pct,So_Don_Thuc_Te,Ty_Le_Mua_Thuc_Te_CR_Pct,Xac_Suat_Du_Bao_TB_Pct,Hành động Marketing Khuyến nghị Tự động
+1. Tầng Nóng (P ≥ 0.65),289,11.84,211,73.01,79.25,Không giảm giá sâu (giữ biên LN); kích hoạt One-Click Checkout & gợi ý Cross-sell/Up-sell
+2. Tầng Ấm (0.35 ≤ P < 0.65),277,11.35,100,36.1,50.15,Tập trung ngân sách ROI: Tung Pop-up Freeship / Voucher 5-10% hoặc Live Chat tư vấn ngay
+3. Tầng Lạnh (P < 0.35),1875,76.81,71,3.79,9.79,Cắt hoàn toàn Ads/Voucher trả phí; chỉ nuôi dưỡng tự nhiên (Organic Email/Content)

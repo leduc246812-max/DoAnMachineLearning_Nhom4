@@ -1,0 +1,9 @@
+﻿Mô hình,Tập dữ liệu,Ghi chú đánh giá,Accuracy,Precision,Recall,F1-Score,ROC-AUC,PR-AUC,Brier Score,TN,FP,FN,TP
+Random Forest (Tuned) — Champion,1. Train (9764 mẫu),Đánh giá nội mẫu (kiểm tra mức độ học khớp),0.9589,0.8137,0.9561,0.8792,0.9938,0.9691,0.0402,7904,334,67,1459
+Random Forest (Tuned) — Champion,2a. Validation — Trung bình 5-Fold (~1952 mẫu/fold),Dùng chọn Champion & Tuning (SD F1 = ±0.0102),0.8958,0.6509,0.7222,0.6842,0.9291,0.739,0.0769,7645,593,424,1102
+Random Forest (Tuned) — Champion,2b. Validation — Gộp toàn bộ OOF (9764 mẫu ngoài fold),Dùng tìm ngưỡng tối ưu lợi nhuận θ* = 0.40,0.8958,0.6501,0.7221,0.6843,0.9289,0.7381,0.0769,7645,593,424,1102
+Random Forest (Tuned) — Champion,3. Test độc lập (2441 mẫu),"Khóa kín, chỉ đánh giá khách quan 1 lần cuối",0.8968,0.6533,0.7251,0.6873,0.9298,0.7297,0.0779,1912,147,105,277
+Logistic Regression (Tuned L1/L2),1. Train (9764 mẫu),Đánh giá nội mẫu (kiểm tra mức độ học khớp),0.8725,0.5703,0.7471,0.6468,0.9009,0.6538,0.1235,7379,859,386,1140
+Logistic Regression (Tuned L1/L2),2a. Validation — Trung bình 5-Fold (~1952 mẫu/fold),Dùng chọn Champion & Tuning (SD F1 = ±0.0156),0.8739,0.5749,0.7438,0.6484,0.8985,0.6531,0.1249,7398,840,391,1135
+Logistic Regression (Tuned L1/L2),2b. Validation — Gộp toàn bộ OOF (9764 mẫu ngoài fold),Dùng tìm ngưỡng tối ưu lợi nhuận θ* = 0.40,0.8739,0.5747,0.7438,0.6484,0.8984,0.6516,0.1249,7398,840,391,1135
+Logistic Regression (Tuned L1/L2),3. Test độc lập (2441 mẫu),"Khóa kín, chỉ đánh giá khách quan 1 lần cuối",0.873,0.5698,0.7696,0.6548,0.9075,0.6611,0.1238,1837,222,88,294

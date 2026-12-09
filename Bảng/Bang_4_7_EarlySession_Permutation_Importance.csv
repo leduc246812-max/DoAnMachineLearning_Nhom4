@@ -1,0 +1,17 @@
+Đặc trưng hành vi sớm (Không dùng PageValues),Sụt giảm ROC-AUC (Mean),Độ lệch chuẩn (SD)
+ExitRates,0.0518,0.0078
+ProductRelated_Duration,0.0501,0.01
+Month,0.0365,0.0045
+ProductRelated,0.0156,0.0037
+BounceRates,0.0131,0.0043
+Administrative,0.0097,0.0026
+TrafficType,0.0079,0.0026
+VisitorType,0.0073,0.0013
+OperatingSystems,0.0055,0.0023
+Administrative_Duration,0.0036,0.0016
+Browser,0.0006,0.0007
+SpecialDay,0.0006,0.0014
+Region,0.0001,0.0012
+Informational_Duration,-0.0004,0.0012
+Informational,-0.0005,0.0011
+Weekend,-0.0006,0.0005

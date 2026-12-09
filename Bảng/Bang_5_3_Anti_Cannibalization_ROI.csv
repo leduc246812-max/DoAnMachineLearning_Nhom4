@@ -1,0 +1,4 @@
+"Chiến lược Phân bổ Ngân sách (Test n=2,441 — Có xét Tự đốt Lợi nhuận)",Phiên phát Voucher,Tổng Chi phí ($),Lợi nhuận Gia tăng ($),Lợi nhuận Ròng ($),ROI (%)
+0. Mass Marketing (Ưu đãi đại trà mọi phiên),2441,8543.5,2328.1,-6215.4,-72.8%
+"1. Naive ML (Phát Voucher nhị phân cho cả Nóng + Ấm, P ≥ 0.35)",566,1981.0,2179.0,198.0,+10.0%
+2. Smart Anti-Cannibalization ML (Ấm: Voucher | Nóng: Cross-sell UX | Lạnh: Cắt Ads),277,1041.8,1913.1,871.3,+83.6%

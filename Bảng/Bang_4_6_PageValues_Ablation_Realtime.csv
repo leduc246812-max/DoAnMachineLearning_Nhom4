@@ -1,0 +1,5 @@
+Kịch bản Kiểm chứng (Anti-Leakage ImbPipeline),CV5 ROC-AUC,CV5 F1,Test ROC-AUC,Test PR-AUC,Test F1 (θ=0.5),Test Precision,Test Recall,ROC-AUC riêng nhóm PV=0,PR-AUC riêng nhóm PV=0
+Full 17 Features — Logistic Regression (Baseline),0.8985,0.6484,0.9075,0.6611,0.6548,0.5698,0.7696,0.7886,0.1442
+No PageValues (16 Features) — Logistic Regression,0.7321,0.3758,0.743,0.3346,0.3728,0.2462,0.767,0.7481,0.1082
+Full 17 Features — Random Forest (Tuned) (Champion),0.9291,0.6842,0.9298,0.7297,0.6873,0.6533,0.7251,0.8552,0.1954
+No PageValues (16 Features) — Random Forest (Tuned) (Early-Session),0.7737,0.3872,0.7793,0.3601,0.3827,0.3621,0.4058,0.7556,0.0945

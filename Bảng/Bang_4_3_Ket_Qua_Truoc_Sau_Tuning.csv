@@ -1,0 +1,7 @@
+Mô hình (Trước vs Sau Tuning),Test Accuracy,Test Precision,Test Recall,Test F1-Score,Test ROC-AUC,Test PR-AUC,Brier Score
+Logistic Regression (Cơ bản SMOTENC),0.8497,0.5135,0.7461,0.6083,0.8881,0.6359,0.1168
+Logistic Regression (Tuned L1/L2),0.873,0.5698,0.7696,0.6548,0.9075,0.6611,0.1238
+Random Forest (Cơ bản SMOTENC),0.8837,0.6,0.7696,0.6743,0.9253,0.6887,0.0885
+Random Forest (Tuned),0.8968,0.6533,0.7251,0.6873,0.9298,0.7297,0.0779
+Gradient Boosting (Cơ bản SMOTENC),0.8882,0.6182,0.7461,0.6762,0.9261,0.7244,0.0836
+Gradient Boosting (Tuned),0.8775,0.5797,0.7906,0.6689,0.9294,0.7291,0.0915

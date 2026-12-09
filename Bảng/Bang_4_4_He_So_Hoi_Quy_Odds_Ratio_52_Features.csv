@@ -1,0 +1,53 @@
+Đặc trưng (Feature),Hệ số hồi quy (Beta),Odds Ratio (exp(Beta)),% Thay đổi Odds ((OR-1)*100%),Chiều tác động
+PageValues,1.8835,6.5767,557.67,"Tích cực (+, Tăng khả năng mua)"
+Month_Nov,0.6724,1.9589,95.89,"Tích cực (+, Tăng khả năng mua)"
+ProductRelated_Duration,0.1949,1.2152,21.52,"Tích cực (+, Tăng khả năng mua)"
+Administrative,0.0748,1.0777,7.77,"Tích cực (+, Tăng khả năng mua)"
+ProductRelated,0.0411,1.042,4.2,"Tích cực (+, Tăng khả năng mua)"
+Informational,0.0118,1.0119,1.19,"Tích cực (+, Tăng khả năng mua)"
+Informational_Duration,0.0032,1.0032,0.32,"Tích cực (+, Tăng khả năng mua)"
+Administrative_Duration,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_Dec,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Weekend,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_Feb,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+BounceRates,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_Mar,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_Oct,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_June,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_Jul,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Month_Sep,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+OperatingSystems_4,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+OperatingSystems_3,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+OperatingSystems_2,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_7,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_8,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_9,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+OperatingSystems_Other,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_10,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_2,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_4,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_5,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_6,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_8,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Browser_Other,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_2,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_3,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_4,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_5,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+Region_6,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_3,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_4,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_5,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_10,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_11,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_13,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_2,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_20,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_8,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_Other,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+VisitorType_Other,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+TrafficType_6,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+VisitorType_Returning_Visitor,0.0,1.0,0.0,Trung lập (Bị L1 triệt tiêu)
+SpecialDay,-0.0477,0.9534,-4.66,"Tiêu cực (-, Giảm khả năng mua)"
+Month_May,-0.1265,0.8812,-11.88,"Tiêu cực (-, Giảm khả năng mua)"
+ExitRates,-0.5084,0.6015,-39.85,"Tiêu cực (-, Giảm khả năng mua)"
